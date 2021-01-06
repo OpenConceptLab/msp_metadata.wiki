@@ -1,5 +1,3 @@
-## Annual MER Update
-
 **Notes:**
 * PEPFAR Monitoring, Evaluation, and Reporting (MER) reference indicators are released annually in a PDF document, providing narrative around the indicators to be reported by PEPFAR sites.
 * The names of Codelists change each year -- the current codelists do not have a period in the name, whereas older lists do
@@ -39,3 +37,9 @@
 
 ### Build the import script
 * Example: `python build_ocl_import.py > logs/build_pepfar_test10_20210106.log`
+
+### Load into OCL
+* tbd
+
+###
+* 
