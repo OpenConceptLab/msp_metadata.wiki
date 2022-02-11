@@ -1,50 +1,49 @@
-# MER 2.5 Updates
-[See here for previous versions](https://github.com/OpenConceptLab/msp_metadata/wiki/Full-List---MER-Key-Updates-and-Changes)
+# MER 2.6 Updates
 
-## New Additions to MER 2.5
+## New Additions to MER 2.6
 
 ### New Indicators
 
-* There are no new indicators for MER 2.5.
+* **PrEP_CT**: PrEP_CT is a quarterly indicator introduced for reporting beginning in FY22 Q1. It measures continued use of PrEP among patients who returned for a follow-up or re-initiation visit.
 
 ### New Disaggregations
 
-* **OVC_SERV**: OVC_SERV has been restructured to distinguish between beneficiaries in the three OVC_SERV program models: OVC Comprehensive, DREAMS, and OVC Preventive. The OVC Comprehensive disaggregate is reported by program participation status, age/sex, Exited or Transferred, and a new disaggregate to distinguish between OVC child beneficiaries aged 18-20 years and caregivers aged 18+. The DREAMS and OVC Preventive disaggregates are reported by age/sex.
+* **AGYW_PREV**: Added a disaggregate on Comprehensive Economic Strengthening.
+
+* **HTS_INDEX**: Added a “Documented Negative” disaggregate for pediatric age/sex bands only.
+
+* **HTS_RECENT**: Data on RITA results will now be disaggregated by testing modality. Added a modality on Social Network Strategies (SNS) testing.
+
+* **HTS_TST**: Added a modality on Social Network Strategies (SNS) testing.
+
+* **OVC_HIVSTAT**: Added pediatric age/sex bands to existing “Status Type” disaggregate.
+
+* **TX_CURR**: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+. Added an optional Focused Populations Disaggregate.
+
+* **TX_NEW**: Added an optional Focused Populations Disaggregate.
+
+* **TX_ML**: Expanded interruption in treatment disaggregate to: <3 months, 3-5 months, 6+ months on treatment before experiencing an interruption in treatment. Added an optional Key Populations disaggregate.
+
+* **TX_RTT**: Added a disaggregate on duration of interruption in treatment: Experienced a treatment interruption of <3 months, 3-5 months, 6+ months before returning to treatment.
+
+* **SC_CURR**: Added two additional pediatric regimens: DTG 10 (90-count) and LPV/r 100/25 tabs (60 tabs/bottle).
+
+* **SC_ARVDISP**: Added two additional pediatric regimen categories: DTG 10 (90-count) and LPV/r 100/25 tabs (60 tabs/bottle).
+
 
 ## Adjustments from MER 2.4
 
 ### Changes in Reporting Frequency
 
-* **PrEP_NEW**: The reporting frequency moves from semi-annually to quarterly in FY21.
-
-* **PrEP_CURR**: The reporting frequency moves from semi-annually to quarterly in FY21.
-
-* **GEND_GBV**: The reporting frequency moves from annually to semi-annually in FY21.
-
-### Modifications to Existing Indicators
-
-* **KP_PREV**: In order to standardize KP disaggregations across the clinical cascade indicators, KP_PREV disaggregations were updated to: FSW, MSM, PWID, TG, and People in prisons and other closed settings. The disaggregations of TG SW, TG non-SW, MSM SW, MSM non-SW, PWID male, and PWID female were retired.
+* **TB_ART**: The reporting frequency moves from quarterly to annual in FY22.
 
 ### Indicator Definition Clarifications
 
-* **OVC_HIVSTAT**: Clarifying language was added to state that the denominator of OVC_HIVSTAT will be auto-calculated from the OVC_SERV “OVC Comprehensive” disaggregate. Only beneficiaries enrolled in the OVC Comprehensive program should be reported in OVC_HIVSTAT.
+* **PrEP_NEW**: The definition was updated to include individuals enrolled on non-oral forms of PrEP, in alignment with COP Guidance.
 
-* **TX_RTT**: Language was added to TX_RTT to state that patients reported in TX_RTT must have been experienced an interruption in treatment during any previous reporting period, successfully restarted ARVs within the current reporting period, and remained on treatment until the end of the reporting period.
-
-* **TX_ML**: Clarifying language was added to outline the relationship between TX_ML and TX_RTT.
-
-### Language Changes
-
-* The following changes were made in order use patient-centered language:
-Retention was changed to “continuity of treatment”.
-Lost to Follow-Up (LTFU) was changed to “interruption in treatment”. Interruption in treatment (IIT) is defined as no clinical contact or ARV drug pickup for greater than 28 days since the last expected contact.
-
-### Central Support
-
-* Financial support at the national or subnational level in areas where PEPFAR is not providing support at the site level is characterized as Central Support. Starting in FY21, PEPFAR Central Support will be collected as third support type, separate from DSD and TA. TX_PVLS will be added to the list of Central Support indicators. Central Support data will continue to be reported annually. For additional information, please refer to the section on PEPFAR Support to Communities and Sites.
 
 ## Removals from MER 2.4
 
 ### Retired Indicators
 
-* **HRH_CURR**: Starting in FY21, HRH_CURR will be retired. HRH Data will be collected via the HRH Inventory. Data collection through the HRH Inventory, along with more robust analysis and programmatic action, will allow PEPFAR to better capture the scope and nature of its staffing investments in order to optimize health worker utilization to advance epidemic control and inform sustainability planning once epidemic control is achieved. See Appendix G for additional information.
+* **PrEP_CURR**: Data on PrEP will be collected using PrEP_NEW and PrEP_CT. PrEP_CURR and PrEP_CT have different definitions and should not be trended together.
