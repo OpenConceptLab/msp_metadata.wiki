@@ -1,6 +1,6 @@
 # Summary
 
-| **Metadata**                 | **Statistics**                                                                |
+| **Metadata Type**            | **Statistics**                                                                |
 |------------------------------|-------------------------------------------------------------------------------|
 | MER Reference Indicators     |        79 reference indicators -- 216 unique definitions across FY16-20       |
 | Data Elements                | 8,810 total: 8,033 defined in DATIM, 904 derived in PDH, with 127 overlapping |
