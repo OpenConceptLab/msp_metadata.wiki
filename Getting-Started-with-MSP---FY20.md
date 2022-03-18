@@ -10,7 +10,7 @@
 
 # Glossary
 
-## Reference Indicators
+## _Reference Indicators_
 **Definition:** 
 Narrative descriptions of PEPFAR’s Monitoring, Evaluation, and Reporting (MER) indicators that are the basis for defining computable indicators, data elements, and their disaggregations.
 
@@ -21,7 +21,7 @@ TX_CURR
 * Description: Number of adults and children currently receiving antiretroviral therapy (ART)
 * Numerator: Number of adults and children currently receiving antiretroviral therapy (ART) Count the number of adults and children who are currently receiving ART.
 
-## Data Elements
+## _Data Elements_
 **Definition:** 
 Data Elements represent the data reported by PEPFAR sites in DATIM entry forms.
 
@@ -37,7 +37,7 @@ TX_CURR (N, DSD, KeyPop/HIVStatus): Receiving ART
 
 * PEPFAR Support Type: Direct Service Delivery
 
-## DATIM Indicators
+## _DATIM Indicators_
 
 **Definition:**
 
@@ -50,7 +50,7 @@ TX_CURR (N, DSD+TA, HIVStatus)
 * Formula:
     * ( {[TX_CURR_N_TA]} + {[TX_CURR_N_DSD]} + {[TX_CURR_N_DSD_HIVStatus]} + {[TX_CURR_N_TA_HIVStatus]} ) / 1
 
-## Codelist
+## _Codelist_
 
 **Definition:**
 
@@ -66,7 +66,7 @@ FY20 Community-based Code List (Zendesk)
     * HTS_INDEX
     * and more.
 
-## Disaggregate / Category Option Combo
+## _Disaggregate / Category Option Combo_
 
 **Definition:**
 
@@ -84,7 +84,7 @@ For Data Element TX_CURR (N, DSD, KeyPop/HIVStatus): Receiving ART, disaggregate
 * People in prisons and other enclosed settings, Positive     
 * TG (Transgender), Positive
 
-## Linkage
+## _Linkage_
 
 **Definition:**
 
@@ -94,7 +94,7 @@ A linkage is a relationship from one data element, reference indicator, or DATIM
 
 DATIM Data Element GEND_GBV (N, DSD, Age/Sex/ViolenceType) TARGET v3 is derived to PDH Data Element GEND_GBV_PhysicalEmotionalViolence (N, DSD) TARGET: GBV Care
 
-## Period / Fiscal Year
+## _Period / Fiscal Year_
 
 **Definition:**
 
@@ -106,7 +106,7 @@ FY20 represents PEPFAR’s Fiscal Year 20
 
 FY17Q2 represents Quarter 2 of PEPFAR’s Fiscal Year 17
 
-## Funding Mechanism
+## _Funding Mechanism_
 
 **Definition:**
 
