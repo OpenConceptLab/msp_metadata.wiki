@@ -116,4 +116,11 @@ Also known as Implementing Mechanism (IM), a funding mechanism is a PEPFAR fundi
 
 _PEPFAR-MOH align: MOH Data_ is a funding mechanism for PEPFAR’s MOH alignment work
 
+# Metadata Sources
 
+|                     **Source**                    |                            **Content**                            |          **Data Export Method**         |      **Last Updated**     |
+|:-------------------------------------------------:|:-----------------------------------------------------------------:|:---------------------------------------:|:-------------------------:|
+| PEPFAR MER Reference Guides v2.0-v2.4 (FY16-20)   | Reference Indicators                                              | Manual data entry                       | FY20                      |
+| ZenDesk: DATIM Data Import and Exchange Resources | Codelists                                                         | Manual data entry                       | Data retrieved 2020-01-07 |
+| DATIM DHIS2 (dev-de.datim.org)                    | Data Elements; DATIM Indicators; Category Option Combos; DataSets | DHIS2 metadata API                      | Exported 2020-06-11       |
+| PEPFAR Data Hub (PDH)                             | Derived Data Elements                                             | Direct database extract (metadata only) | Exported 2020-01-11       |
