@@ -2,11 +2,11 @@
 
 | **Metadata Type**            | **Statistics**                                                                |
 |------------------------------|-------------------------------------------------------------------------------|
-| MER Reference Indicators     |        79 reference indicators -- 216 unique definitions across FY16-20       |
-| Data Elements                | 8,810 total: 8,033 defined in DATIM, 904 derived in PDH, with 127 overlapping |
+| MER Reference Indicators     |        81 reference indicators -- 306 unique definitions across FY16-22       |
+| Data Elements                | 9,172 total: 8,091 defined in DATIM, 1,139 derived in iHub, with 58 overlap   |
 | DATIM Category Option Combos |                                     11,125                                    |
-| DATIM Indicators             |                                      764                                      |
-| DATIM Code Lists             |                         125 code lists across FY16-20                         |
+| DATIM Indicators             |                                      1,376                                    |
+| DATIM Code Lists             |                         162 code lists across FY16-22                         |
 
 # Glossary
 
@@ -25,7 +25,7 @@ TX_CURR
 **Definition:** 
 Data Elements represent the data reported by PEPFAR sites in DATIM entry forms.
 
-There is also a special class of derived data elements defined in the PEPFAR Data Hub (PDH) that are calculated from data elements in DATIM. Derived data elements are otherwise the same as data elements in DATIM and use the same disaggregationsIn practice.
+There is also a special class of derived data elements defined in the PEPFAR Data Hub (iHub) that are calculated from data elements in DATIM. Derived data elements are otherwise the same as data elements in DATIM and use the same disaggregationsIn practice.
 
 **Example:**
 TX_CURR (N, DSD, KeyPop/HIVStatus): Receiving ART
@@ -92,7 +92,7 @@ A linkage is a relationship from one data element, reference indicator, or DATIM
 
 **Example:**
 
-DATIM Data Element GEND_GBV (N, DSD, Age/Sex/ViolenceType) TARGET v3 is derived to PDH Data Element GEND_GBV_PhysicalEmotionalViolence (N, DSD) TARGET: GBV Care
+DATIM Data Element GEND_GBV (N, DSD, Age/Sex/ViolenceType) TARGET v3 is derived to iHub Data Element GEND_GBV_PhysicalEmotionalViolence (N, DSD) TARGET: GBV Care
 
 ### _Period / Fiscal Year_
 
@@ -120,7 +120,7 @@ _PEPFAR-MOH align: MOH Data_ is a funding mechanism for PEPFAR’s MOH alignment
 
 |                     **Source**                    |                            **Content**                            |          **Data Export Method**         |      **Last Updated**     |
 |:-------------------------------------------------:|:-----------------------------------------------------------------:|:---------------------------------------:|:-------------------------:|
-| PEPFAR MER Reference Guides v2.0-v2.4 (FY16-20)   | Reference Indicators                                              | Manual data entry                       | FY20                      |
-| ZenDesk: DATIM Data Import and Exchange Resources | Codelists                                                         | Manual data entry                       | Data retrieved 2020-01-07 |
-| DATIM DHIS2 (dev-de.datim.org)                    | Data Elements; DATIM Indicators; Category Option Combos; DataSets | DHIS2 metadata API                      | Exported 2020-06-11       |
-| PEPFAR Data Hub (PDH)                             | Derived Data Elements                                             | Direct database extract (metadata only) | Exported 2020-01-11       |
+| PEPFAR MER Reference Guides v2.0-v2.6 (FY16-22)   | Reference Indicators                                              | Manual data entry                       | FY22                      |
+| ZenDesk: DATIM Data Import and Exchange Resources | Codelists                                                         | Manual data entry                       | Data retrieved 2022-01-31 |
+| DATIM DHIS2 (dev-de.datim.org)                    | Data Elements; DATIM Indicators; Category Option Combos; DataSets | DHIS2 metadata API                      | Exported 2022-01-28       |
+| PEPFAR Data Hub (iHub)                            | Derived Data Elements                                             | Direct database extract (metadata only) | Exported 2022-02-17       |
