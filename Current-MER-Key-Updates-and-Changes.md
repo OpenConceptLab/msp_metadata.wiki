@@ -1,49 +1,40 @@
-# MER 2.6 Updates
+# MER 2.6.1 Updates
 
-## New Additions to MER 2.6
+Through the past several years of quarterly, site-level monitoring, PEPFAR programs have used data to improve implementation. Changes to the MER guidance highlight key program areas (e.g., index testing services) that should be taken to scale. Tables [3](https://datim.zendesk.com/hc/article_attachments/10003735798420#%5B%7B%22num%22%3A69%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C33%2C149%2C0%5D) and [4](https://datim.zendesk.com/hc/article_attachments/10003735798420#%5B%7B%22num%22%3A77%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C33%2C743%2C0%5D) and [Figure 11](https://datim.zendesk.com/hc/article_attachments/10003735798420#%5B%7B%22num%22%3A80%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C33%2C743%2C0%5D) on the following pages highlight the key details for the MER indicators.
 
-### New Indicators
+This guidance goes into effect with FY 2023 reporting with the first reporting on these indicators taking place in Q1 of FY 2023 for results that occurred from October 1 – December 31, 2022.
 
-* **PrEP_CT**: PrEP_CT is a quarterly indicator introduced for reporting beginning in FY22 Q1. It measures continued use of PrEP among patients who returned for a follow-up or re-initiation visit.
+For changes prior to version 2.6.1, refer to the MER guidance from previous years.
 
-### New Disaggregations
+## Indicator Trainings
 
-* **AGYW_PREV**: Added a disaggregate on Comprehensive Economic Strengthening.
+Indicator training videos and content have been created by PEPFAR HQ technical area experts and uploaded
+on the [MER DATIM support page](https://datim.zendesk.com/hc/en-us/sections/200929315-MER). There is a training available for each technical area (e.g., TB, Treatment,
+HTS, etc.). Please note that the MER training videos are available to both USG and implementing partner
+staff with access to DATIM.
 
-* **HTS_INDEX**: Added a “Documented Negative” disaggregate for pediatric age/sex bands only.
+Data entry screens reflecting the changes outlined in this guidance document are under development. Once
+finalized, screenshots will be captured on the DATIM support site at the following link:
+https://datim.zendesk.com/hc/en-us/articles/360001143166-DATIM-Data-Entry-Form-Screen-Shot-Repository.
 
-* **HTS_RECENT**: Data on RITA results will now be disaggregated by testing modality. Added a modality on Social Network Strategies (SNS) testing.
+## New Indicators
 
-* **HTS_TST**: Added a modality on Social Network Strategies (SNS) testing.
+**None**
 
-* **OVC_HIVSTAT**: Added pediatric age/sex bands to existing “Status Type” disaggregate.
+## New Disaggregations
 
-* **TX_CURR**: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+. Added an optional Focused Populations Disaggregate.
+ * CXCA_TX: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+.
+ * PMTCT_ART: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+.
+ * TB_ART: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+.
+ * TX_ML: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+.
+ * TX_NEW: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+.
+ * TX_PVLS: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+.
+ * TX_RTT: Expanded 50+ age band to 50-54, 55-59, 60-64, 65+.
 
-* **TX_NEW**: Added an optional Focused Populations Disaggregate.
+## Changes in Reporting Frequency
 
-* **TX_ML**: Expanded interruption in treatment disaggregate to: <3 months, 3-5 months, 6+ months on treatment before experiencing an interruption in treatment. Added an optional Key Populations disaggregate.
+See [Table 4](See Table 4 for more details on indicator reporting frequency.) for more details on indicator reporting frequency.
+**None**
 
-* **TX_RTT**: Added a disaggregate on duration of interruption in treatment: Experienced a treatment interruption of <3 months, 3-5 months, 6+ months before returning to treatment.
-
-* **SC_CURR**: Added two additional pediatric regimens: DTG 10 (90-count) and LPV/r 100/25 tabs (60 tabs/bottle).
-
-* **SC_ARVDISP**: Added two additional pediatric regimen categories: DTG 10 (90-count) and LPV/r 100/25 tabs (60 tabs/bottle).
-
-
-## Adjustments from MER 2.5
-
-### Changes in Reporting Frequency
-
-* **TB_ART**: The reporting frequency moves from quarterly to annual in FY22.
-
-### Indicator Definition Clarifications
-
-* **PrEP_NEW**: The definition was updated to include individuals enrolled on non-oral forms of PrEP, in alignment with COP Guidance.
-
-
-## Removals from MER 2.5
-
-### Retired Indicators
-
-* **PrEP_CURR**: Data on PrEP will be collected using PrEP_NEW and PrEP_CT. PrEP_CURR and PrEP_CT have different definitions and should not be trended together.
+## Retired Indicators
+**None**
