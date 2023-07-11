@@ -33,7 +33,7 @@ https://datim.zendesk.com/hc/en-us/articles/360001143166-DATIM-Data-Entry-Form-S
 
 ## Changes in Reporting Frequency
 
-See [Table 4](See Table 4 for more details on indicator reporting frequency.) for more details on indicator reporting frequency.
+See [Table 4](https://help.datim.org/hc/article_attachments/10003735798420) for more details on indicator reporting frequency.
 **None**
 
 ## Retired Indicators
